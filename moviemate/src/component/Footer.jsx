@@ -85,7 +85,7 @@ const Footer = () => {
             <span className="text-sm text-gray-500 sm:text-center dark:text-gray-400">
               © 2025{" "}
               <Link href="" className="hover:underline">
-                MovieMate
+                MovieMate -- 
               </Link>
               . All Rights Reserved For S.HamedHosseinian.
             </span>
